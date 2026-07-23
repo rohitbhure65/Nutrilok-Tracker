@@ -2,55 +2,33 @@
 
 **Last Updated:** July 23, 2026
 
-nutriloktracker is an open-source Flutter application built with **Clean Architecture**
-and **BLoC** state management. The project is designed to be maintainable,
-testable, and easy to extend.
+nutriloktracker is a Flutter-based nutrition tracking application currently in early development.
 
-## Stack at a Glance
+## Current Status
 
-| Category       | Choice              |
-|----------------|---------------------|
-| Framework      | Flutter 3.35.1     |
-| State Mgmt     | BLoC         |
-| API / Backend  | REST (Dio)        |
-| Local Storage  | Hive    |
-| App ID         | com.nutrilok.tracker           |
+This project is in the initial development phase. The codebase currently contains the default Flutter template with basic counter functionality.
 
-## What nutriloktracker Offers
+## Planned Features
 
-- Clean Architecture scaffold (data / domain / presentation)
-- JWT authentication (login / register / refresh)
-- OAuth — Google / Apple Sign-In
-- Biometric authentication (fingerprint / face ID)
-- Firebase Authentication
-- Cloud Firestore integration
-- Push notifications via FCM
-- Local notifications
-- Dark / Light theme support
-- Multi-language support (internationalization)
-- Native splash screen
-- Onboarding screens
-- Image picker (camera + gallery)
-- File picker
-- PDF viewer
-- PDF generation
-- QR / Barcode scanner
-- QR code generator
-- Location services (GPS)
-- Google Maps integration
-- Payment gateway integration
-- In-App Purchases
-- Charts and data visualisation
-- Bluetooth (flutter_blue_plus)
-- Deep links / App links
-- Connectivity monitoring
-- GitHub Actions CI/CD pipeline
+The application is planned to include:
+- Offline nutrition tracking
+- Food database with local storage
+- Meal logging and tracking
+- Calorie and macro calculation
+- Progress tracking and charts
+- User profiles and goals
+
+## Technology Stack (Planned)
+
+- Framework: Flutter
+- Language: Dart
+- State Management: TBD
+- Local Storage: TBD
+- Database: TBD
 
 ## Open Source
 
-nutriloktracker welcomes community contributions. If you want to fix bugs, improve
-performance, expand tooling, or polish the user experience, pull requests and
-well-scoped issues are encouraged.
+nutriloktracker welcomes community contributions. Once the core architecture is established, contributions will be welcomed to fix bugs, improve performance, expand features, and polish the user experience.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community expectations.
